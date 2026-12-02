@@ -218,6 +218,9 @@
     .devocional-lista { list-style: none; margin: 22px 0 30px; display: grid; gap: 12px; color: var(--texto-suave); }
     .devocional-lista li { display: flex; gap: 12px; }
     .devocional-lista li::before { content: "✦"; color: var(--bronze); }
+    .devocional-nota { margin-top: 16px; font-size: 14px; color: var(--texto-suave); line-height: 1.6; }
+    .devocional-nota a { color: var(--marrom-escuro); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    #devocional { scroll-margin-top: 120px; }
 
     /* redes */
     .redes { text-align: center; }
@@ -468,10 +471,11 @@
             <li>Narração em áudio para ouvir no caminho</li>
             <li>Diário espiritual e progresso salvos na sua conta, direto do celular</li>
           </ul>
-          <div class="botoes">
-            <a href="ebook.html" class="btn btn-escuro">Quero o e-book</a>
-            <a href="https://wa.me/5594984251206?text=Ol%C3%A1%2C%20Dr.%20Denis!%20Quero%20entrar%20na%20lista%20de%20espera%20do%20devocional%20Doce%20Esp%C3%ADrito%20Santo." class="btn btn-linha" target="_blank" rel="noopener noreferrer">Lista de espera do devocional</a>
+          <div class="botoes" id="devocional">
+            <a href="https://pay.kiwify.com.br/biLMQ3U" class="btn btn-escuro" target="_blank" rel="noopener noreferrer">Assinar o devocional · R$ 147/ano</a>
+            <a href="https://pay.kiwify.com.br/Otggh2I" class="btn btn-linha" target="_blank" rel="noopener noreferrer">Plano mensal · R$ 19,90</a>
           </div>
+          <p class="devocional-nota">Os 7 primeiros dias são grátis: <a href="https://doce-espirito-santo-app.vercel.app" target="_blank" rel="noopener noreferrer">experimente o app antes de assinar</a>. Prefere o livro? <a href="ebook.html">Conheça o e-book</a>.</p>
         </div>
       </div>
     </section>
